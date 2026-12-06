@@ -1,0 +1,64 @@
+name: Personnel Package visibility
+
+# The on/off button: GitHub > Actions > "Personnel Package visibility" > Run workflow.
+# It sets the `draft:` line in content/personnel-package/index.md, commits it,
+# and redeploys the site.
+on:
+  workflow_dispatch:
+    inputs:
+      visibility:
+        description: "Personnel Package on the website"
+        required: true
+        type: choice
+        options:
+          - Show
+          - Hide
+
+permissions:
+  contents: write # commit the change
+  actions: write  # start the deploy workflow
+
+concurrency:
+  group: personnel-package-visibility
+  cancel-in-progress: false
+
+jobs:
+  toggle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set visibility
+        env:
+          VISIBILITY: ${{ inputs.visibility }}
+        run: |
+          file=content/personnel-package/index.md
+          if [ "$VISIBILITY" = "Show" ]; then draft=false; else draft=true; fi
+
+          # Only the first `draft:` line, which is the one in the front matter.
+          sed -i -E "0,/^draft: (true|false)$/s//draft: ${draft}/" "$file"
+          if ! grep -qx "draft: ${draft}" "$file"; then
+            echo "::error::No 'draft: true|false' line found in $file"
+            exit 1
+          fi
+
+          if git diff --quiet; then
+            echo "Already set to ${VISIBILITY}. Nothing to commit."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "${VISIBILITY} Personnel Package"
+            git push origin HEAD:main
+          fi
+
+      # A push made by this workflow does not start other workflows, so start the deploy explicitly.
+      - name: Redeploy site
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VISIBILITY: ${{ inputs.visibility }}
+        run: |
+          gh workflow run deploy.yml --ref main --repo "$GITHUB_REPOSITORY"
+          echo "Personnel Package set to **${VISIBILITY}**. The site is redeploying and will update in about a minute." >> "$GITHUB_STEP_SUMMARY"
