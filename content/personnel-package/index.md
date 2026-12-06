@@ -1,5 +1,14 @@
 ---
 title: "Personnel Package"
+# Visibility switch. Flip it with the "Personnel Package visibility" workflow
+# (GitHub > Actions), or edit this line by hand:
+#   true  = hidden: no menu item, no page, none of the files in this folder published
+#   false = visible
+draft: true
+menu:
+  main:
+    name: "Personnel Package"
+    weight: 5
 ---
 
 # Contract Renewal Application
@@ -186,27 +195,27 @@ Since joining GVSU in August 2023, I have taught a total of **21 course sections
 
 | Course Name | Course Number | Term | Year | Section | Enrollment | Syllabus |
 |-------------|---------------|------|------|---------|------------|----------|
-| Network Systems Management | CIS 337 | Fall | 2023 | 1 | 24 | [PDF](/docs/syllabi/cis337_fall2023_sec1.pdf) |
-| Network Systems Management | CIS 337 | Fall | 2023 | 2 | 21 | [PDF](/docs/syllabi/cis337_fall2023_sec2.pdf) |
-| Secure Software Engineering | CIS 518 | Fall | 2023 | 1 | 26 | [PDF](/docs/syllabi/cis518_fall2023.pdf) |
-| Introduction to Cybersecurity | CIS 258 | Winter | 2024 | 1 | 18 | [PDF](/docs/syllabi/cis258_winter2024_sec1.pdf) |
-| Introduction to Cybersecurity | CIS 258 | Winter | 2024 | 2 | 19 | [PDF](/docs/syllabi/cis258_winter2024_sec2.pdf) |
-| Cybersecurity Project | CIS 468 | Winter | 2024 | 1 | 13 | [PDF](/docs/syllabi/cis468_winter2024.pdf) |
+| Network Systems Management | CIS 337 | Fall | 2023 | 1 | 24 | [PDF](/personnel-package/docs/syllabi/cis337_fall2023_sec1.pdf) |
+| Network Systems Management | CIS 337 | Fall | 2023 | 2 | 21 | [PDF](/personnel-package/docs/syllabi/cis337_fall2023_sec2.pdf) |
+| Secure Software Engineering | CIS 518 | Fall | 2023 | 1 | 26 | [PDF](/personnel-package/docs/syllabi/cis518_fall2023.pdf) |
+| Introduction to Cybersecurity | CIS 258 | Winter | 2024 | 1 | 18 | [PDF](/personnel-package/docs/syllabi/cis258_winter2024_sec1.pdf) |
+| Introduction to Cybersecurity | CIS 258 | Winter | 2024 | 2 | 19 | [PDF](/personnel-package/docs/syllabi/cis258_winter2024_sec2.pdf) |
+| Cybersecurity Project | CIS 468 | Winter | 2024 | 1 | 13 | [PDF](/personnel-package/docs/syllabi/cis468_winter2024.pdf) |
 | Master's Project | CIS 693 | Winter | 2024 | 15 | 1 | — |
-| Network Systems Management | CIS 337 | Fall | 2024 | 1 | 22 | [PDF](/docs/syllabi/cis337_fall2024_sec1.pdf) |
-| Network Systems Management | CIS 337 | Fall | 2024 | 2 | 22 | [PDF](/docs/syllabi/cis337_fall2024_sec2.pdf) |
-| Cybersecurity Project | CIS 468 | Fall | 2024 | 1 | 9 | [PDF](/docs/syllabi/cis468_fall2024.pdf) |
+| Network Systems Management | CIS 337 | Fall | 2024 | 1 | 22 | [PDF](/personnel-package/docs/syllabi/cis337_fall2024_sec1.pdf) |
+| Network Systems Management | CIS 337 | Fall | 2024 | 2 | 22 | [PDF](/personnel-package/docs/syllabi/cis337_fall2024_sec2.pdf) |
+| Cybersecurity Project | CIS 468 | Fall | 2024 | 1 | 9 | [PDF](/personnel-package/docs/syllabi/cis468_fall2024.pdf) |
 | Master's Project | CIS 693 | Fall | 2024 | 12 | 2 | — |
-| Network Systems Management | CIS 337 | Winter | 2025 | 1 | 18 | [PDF](/docs/syllabi/cis337_winter2025_sec1.pdf) |
-| Network Systems Management | CIS 337 | Winter | 2025 | 2 | 24 | [PDF](/docs/syllabi/cis337_winter2025_sec2.pdf) |
-| Cybersecurity Project | CIS 468 | Winter | 2025 | 1 | 15 | [PDF](/docs/syllabi/cis468_winter2025.pdf) |
+| Network Systems Management | CIS 337 | Winter | 2025 | 1 | 18 | [PDF](/personnel-package/docs/syllabi/cis337_winter2025_sec1.pdf) |
+| Network Systems Management | CIS 337 | Winter | 2025 | 2 | 24 | [PDF](/personnel-package/docs/syllabi/cis337_winter2025_sec2.pdf) |
+| Cybersecurity Project | CIS 468 | Winter | 2025 | 1 | 15 | [PDF](/personnel-package/docs/syllabi/cis468_winter2025.pdf) |
 | Master's Project | CIS 693 | Winter | 2025 | 5 | 3 | — |
-| Secure Software Engineering | CIS 418 | Fall | 2025 | 1 | 35 | [PDF](/docs/syllabi/cis418_fall2025_sec1.pdf) |
-| Secure Software Engineering | CIS 418 | Fall | 2025 | 2 | 21 | [PDF](/docs/syllabi/cis418_fall2025_sec2.pdf) |
+| Secure Software Engineering | CIS 418 | Fall | 2025 | 1 | 35 | [PDF](/personnel-package/docs/syllabi/cis418_fall2025_sec1.pdf) |
+| Secure Software Engineering | CIS 418 | Fall | 2025 | 2 | 21 | [PDF](/personnel-package/docs/syllabi/cis418_fall2025_sec2.pdf) |
 | Independent Study | CIS 499 | Fall | 2025 | 4 | 1 | — |
-| Data Communications | CIS 457 | Winter | 2026 | 2 | 18 | [PDF](/docs/syllabi/Syllabus_CIS457_02_Winter2026.pdf) |
-| Data Communications | CIS 457 | Winter | 2026 | 4 | 18 | [PDF](/docs/syllabi/Syllabus_CIS457_04_Winter2026.pdf) |
-| Computer Networking | CIS 654 | Winter | 2026 | 1 | 30 | [PDF](/docs/syllabi/cis654_winter2026.pdf) |
+| Data Communications | CIS 457 | Winter | 2026 | 2 | 18 | [PDF](/personnel-package/docs/syllabi/Syllabus_CIS457_02_Winter2026.pdf) |
+| Data Communications | CIS 457 | Winter | 2026 | 4 | 18 | [PDF](/personnel-package/docs/syllabi/Syllabus_CIS457_04_Winter2026.pdf) |
+| Computer Networking | CIS 654 | Winter | 2026 | 1 | 30 | [PDF](/personnel-package/docs/syllabi/cis654_winter2026.pdf) |
 
 **Summary:**
 - **Total Course Sections Taught:** 21
@@ -313,25 +322,25 @@ The trajectory of my evaluations, from initial ratings around 3.8-4.1 in my firs
 
 #### Evaluation Visualizations
 
-![Figure 1: Overall Ratings Over Time](/images/evaluations/fig1_overall_ratings_over_time.png)
+![Figure 1: Overall Ratings Over Time](/personnel-package/images/evaluations/fig1_overall_ratings_over_time.png)
 *Figure 1: Overall Ratings Over Time*
 
-![Figure 2: Instructor Ratings by Semester](/images/evaluations/fig2_instructor_ratings_by_semester.png)
+![Figure 2: Instructor Ratings by Semester](/personnel-package/images/evaluations/fig2_instructor_ratings_by_semester.png)
 *Figure 2: Instructor Ratings by Semester*
 
-![Figure 3: Challenge and Engagement Index Over Time](/images/evaluations/fig3_cei_over_time.png)
+![Figure 3: Challenge and Engagement Index Over Time](/personnel-package/images/evaluations/fig3_cei_over_time.png)
 *Figure 3: Challenge and Engagement Index Over Time*
 
-![Figure 4: Ratings by Course](/images/evaluations/fig4_ratings_by_course.png)
+![Figure 4: Ratings by Course](/personnel-package/images/evaluations/fig4_ratings_by_course.png)
 *Figure 4: Ratings by Course*
 
-![Figure 5: CIS 337 Trajectory](/images/evaluations/fig7_cis337_trajectory.png)
+![Figure 5: CIS 337 Trajectory](/personnel-package/images/evaluations/fig7_cis337_trajectory.png)
 *Figure 5: CIS 337 Trajectory*
 
-![Figure 6: Teaching Radar](/images/evaluations/fig8_teaching_radar.png)
+![Figure 6: Teaching Radar](/personnel-package/images/evaluations/fig8_teaching_radar.png)
 *Figure 6: Teaching Radar*
 
-![Figure 7: CIS 337 Effectiveness Trajectory](/images/evaluations/fig9_cis337_effectiveness_trajectory.png)
+![Figure 7: CIS 337 Effectiveness Trajectory](/personnel-package/images/evaluations/fig9_cis337_effectiveness_trajectory.png)
 *Figure 7: CIS 337 Effectiveness Trajectory*
 
 #### Class Visitation Reports
@@ -340,8 +349,8 @@ The following class visit reports document peer observations of my teaching:
 
 | Report Type | Document |
 |-------------|----------|
-| In-Person Class Visits (CIS 418 sections 1 and 2) | [PDF](/docs/class-visits/in_person_visits.pdf) |
-| Online Class Assessment (CIS 654) | [PDF](/docs/class-visits/online_visits.pdf) |
+| In-Person Class Visits (CIS 418 sections 1 and 2) | [PDF](/personnel-package/docs/class-visits/in_person_visits.pdf) |
+| Online Class Assessment (CIS 654) | [PDF](/personnel-package/docs/class-visits/online_visits.pdf) |
 
 I want to thank my colleagues who assessed my courses with their class visits and for providing me with their valuable comments. In my correspondence with them after their evaluations, their feedback was very positive.
 The most rewarding comment came from Christan Trefftz who told me in an email after his class visit *"I am not a cybersecurity person, but if I were to teach again, I think a setup like the one you have for your course promotes hands-on learning"*, and in a subsequent email he repeated *"If I were to teach again, I would follow your lead"*.
@@ -497,23 +506,23 @@ Below are samples of graded student work demonstrating my assessment practices a
 **CIS 258 - Introduction to Cybersecurity:**
 | Sample | Link |
 |--------|------|
-| Graded Assignment | [PDF](/docs/graded-work/cis258_sample.pdf) |
+| Graded Assignment | [PDF](/personnel-package/docs/graded-work/cis258_sample.pdf) |
 
 **CIS 337 - Network Systems Management:**
 | Sample | Link |
 |--------|------|
-| Lab 5 Report | [PDF](/docs/graded-work/cis337_lab5_report.pdf) |
-| Lab 6 Report | [PDF](/docs/graded-work/cis337_lab6_report.pdf) |
-| Wireshark Lab IP | [PDF](/docs/graded-work/cis337_wireshark_lab_ip.pdf) |
-| Midterm 1 Review | [PPTX](/docs/graded-work/cis337_midterm1_review.pptx) |
-| Midterm 2 Review | [PPTX](/docs/graded-work/cis337_midterm2_review.pptx) |
+| Lab 5 Report | [PDF](/personnel-package/docs/graded-work/cis337_lab5_report.pdf) |
+| Lab 6 Report | [PDF](/personnel-package/docs/graded-work/cis337_lab6_report.pdf) |
+| Wireshark Lab IP | [PDF](/personnel-package/docs/graded-work/cis337_wireshark_lab_ip.pdf) |
+| Midterm 1 Review | [PPTX](/personnel-package/docs/graded-work/cis337_midterm1_review.pptx) |
+| Midterm 2 Review | [PPTX](/personnel-package/docs/graded-work/cis337_midterm2_review.pptx) |
 
 **CIS 518 - Secure Software Engineering:**
 | Sample | Link |
 |--------|------|
-| Lab 1 Report (Sample 1) | [PDF](/docs/graded-work/cis518_lab1_report_1.pdf) |
-| Lab 1 Report (Sample 2) | [PDF](/docs/graded-work/cis518_lab1_report_2.pdf) |
-| Lab 1 Report (Sample 3) | [PDF](/docs/graded-work/cis518_lab1_report_3.pdf) |
+| Lab 1 Report (Sample 1) | [PDF](/personnel-package/docs/graded-work/cis518_lab1_report_1.pdf) |
+| Lab 1 Report (Sample 2) | [PDF](/personnel-package/docs/graded-work/cis518_lab1_report_2.pdf) |
+| Lab 1 Report (Sample 3) | [PDF](/personnel-package/docs/graded-work/cis518_lab1_report_3.pdf) |
 
 ---
 
@@ -543,15 +552,15 @@ These exercises were developed iteratively based on which topics students found 
 
 | Topic | Exercise | Solution |
 |-------|----------|----------|
-| NAT | [Exercise 1](/docs/exercises/nat_exercise_1.pdf) | [Solution](/docs/exercises/nat_exercise_1_solutions.pdf) |
-| NAT | [Exercise 2](/docs/exercises/nat_exercise_2.pdf) | [Solution](/docs/exercises/nat_exercise_2_solutions.pdf) |
-| NAT | [Exercise 3](/docs/exercises/nat_exercise_3.pdf) | [Solution](/docs/exercises/nat_exercise_3_solutions.pdf) |
-| NAT, ARP, DNS, and Routing | [Exercise 1](/docs/exercises/nat_arp_dns_routing_exercise_1.pdf) | [Solution](/docs/exercises/nat_arp_dns_routing_exercise_1_solutions.pdf) |
-| Network Bandwidth | [Exercise 1](/docs/exercises/network_bandwidth_exercise_1.pdf) | [Solution](/docs/exercises/network_bandwidth_exercise_1_solutions.pdf) |
-| Network Bandwidth | [Exercise 2](/docs/exercises/network_bandwidth_exercise_2.pdf) | [Solution](/docs/exercises/network_bandwidth_exercise_2_solutions.pdf) |
-| Network Bandwidth | [Exercise 3](/docs/exercises/network_bandwidth_exercise_3.pdf) | [Solution](/docs/exercises/network_bandwidth_exercise_3_solutions.pdf) |
-| Subnets | [Exercise 1](/docs/exercises/subnets_exercise_1.pdf) | [Solution](/docs/exercises/subnets_exercise_1_solutions.pdf) |
-| Subnets | [Exercise 2](/docs/exercises/subnets_exercise_2.pdf) | [Solution](/docs/exercises/subnets_exercise_2_solutions.pdf) |
+| NAT | [Exercise 1](/personnel-package/docs/exercises/nat_exercise_1.pdf) | [Solution](/personnel-package/docs/exercises/nat_exercise_1_solutions.pdf) |
+| NAT | [Exercise 2](/personnel-package/docs/exercises/nat_exercise_2.pdf) | [Solution](/personnel-package/docs/exercises/nat_exercise_2_solutions.pdf) |
+| NAT | [Exercise 3](/personnel-package/docs/exercises/nat_exercise_3.pdf) | [Solution](/personnel-package/docs/exercises/nat_exercise_3_solutions.pdf) |
+| NAT, ARP, DNS, and Routing | [Exercise 1](/personnel-package/docs/exercises/nat_arp_dns_routing_exercise_1.pdf) | [Solution](/personnel-package/docs/exercises/nat_arp_dns_routing_exercise_1_solutions.pdf) |
+| Network Bandwidth | [Exercise 1](/personnel-package/docs/exercises/network_bandwidth_exercise_1.pdf) | [Solution](/personnel-package/docs/exercises/network_bandwidth_exercise_1_solutions.pdf) |
+| Network Bandwidth | [Exercise 2](/personnel-package/docs/exercises/network_bandwidth_exercise_2.pdf) | [Solution](/personnel-package/docs/exercises/network_bandwidth_exercise_2_solutions.pdf) |
+| Network Bandwidth | [Exercise 3](/personnel-package/docs/exercises/network_bandwidth_exercise_3.pdf) | [Solution](/personnel-package/docs/exercises/network_bandwidth_exercise_3_solutions.pdf) |
+| Subnets | [Exercise 1](/personnel-package/docs/exercises/subnets_exercise_1.pdf) | [Solution](/personnel-package/docs/exercises/subnets_exercise_1_solutions.pdf) |
+| Subnets | [Exercise 2](/personnel-package/docs/exercises/subnets_exercise_2.pdf) | [Solution](/personnel-package/docs/exercises/subnets_exercise_2_solutions.pdf) |
 
 #### Laboratory Assignment Revisions
 
@@ -577,9 +586,9 @@ Below are sample laboratory assignments I created for CIS 337:
 
 | Lab | Assignment | Solution |
 |-----|------------|----------|
-| Lab 7: NAT, ARP, DNS, and Routing | [Assignment](/docs/labs/lab7_nat_arp_dns_routing.docx) | [Solution](/docs/labs/lab7_nat_arp_dns_routing_answers.docx) |
-| Lab 8: Subnets | [Assignment](/docs/labs/lab8_subnets.doc) | [Solution](/docs/labs/lab8_subnets_answers.doc) |
-| Lab 9: Network Design | [Assignment](/docs/labs/lab9_network_design.docx) | [Solution](/docs/labs/lab9_network_design_answers.docx) |
+| Lab 7: NAT, ARP, DNS, and Routing | [Assignment](/personnel-package/docs/labs/lab7_nat_arp_dns_routing.docx) | [Solution](/personnel-package/docs/labs/lab7_nat_arp_dns_routing_answers.docx) |
+| Lab 8: Subnets | [Assignment](/personnel-package/docs/labs/lab8_subnets.doc) | [Solution](/personnel-package/docs/labs/lab8_subnets_answers.doc) |
+| Lab 9: Network Design | [Assignment](/personnel-package/docs/labs/lab9_network_design.docx) | [Solution](/personnel-package/docs/labs/lab9_network_design_answers.docx) |
 
 #### Impact of Revisions
 
@@ -693,7 +702,7 @@ Although all of the funding I have been awarded so far is internal, I have submi
 
 I am also developing a proposal for the NSF Cybersecurity Innovation for Cyberinfrastructure (CICI), Transition to Cyberinfrastructure Resilience (TCR) program, as a PI, with Co-PI Sara Sutton. This work is a direct result of the GVSU Seed Fund we received.
 
-*The [panel review of my NSF CRII proposal](/docs/nsf_crii_panel_review.pdf) is available for reference. The rest of my proposals did not receive feedback.*
+*The [panel review of my NSF CRII proposal](/personnel-package/docs/nsf_crii_panel_review.pdf) is available for reference. The rest of my proposals did not receive feedback.*
 
 ---
 
@@ -974,8 +983,8 @@ The following documents are my peer evaluations:
 
 | Academic Year | Document |
 |---------------|----------|
-| 2023-2024 | [PDF](/docs/peer-evaluations/peer_evaluation_2023-2024.pdf) |
-| 2024-2025 | [PDF](/docs/peer-evaluations/peer_evaluation_2024-2025.pdf) |
+| 2023-2024 | [PDF](/personnel-package/docs/peer-evaluations/peer_evaluation_2023-2024.pdf) |
+| 2024-2025 | [PDF](/personnel-package/docs/peer-evaluations/peer_evaluation_2024-2025.pdf) |
 
 <script>
 document.addEventListener('DOMContentLoaded', function() {

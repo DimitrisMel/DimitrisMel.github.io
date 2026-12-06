@@ -1,4 +1,4 @@
-baseURL: "https://dimitrismel.github.io/"
+baseURL: "https://dimitriosmelissourgos.com/"
 languageCode: "en-us"
 title: "Dimitrios Melissourgos, Ph.D."
 theme: "academic"
@@ -60,9 +60,8 @@ menu:
     - name: "CV"
       url: "/cv/"
       weight: 3
-    - name: "Personnel Package"
-      url: "/personnel-package/"
-      weight: 5
+    # "Personnel Package" (weight 5) is defined in content/personnel-package/index.md
+    # so that it appears only when that page is published.
 
 # Markdown rendering
 markup:
